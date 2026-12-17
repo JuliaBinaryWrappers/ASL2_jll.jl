@@ -1,160 +1,160 @@
 [[ASL2]]
 arch = "aarch64"
-git-tree-sha1 = "ee32d83452ff1c485710afcef6d078656be49670"
+git-tree-sha1 = "0b36c506c513fc774db681b2162b824d71780f01"
 os = "macos"
 
     [[ASL2.download]]
-    sha256 = "0355ef19ec251707455a187d09f67433f39dd1463b864c394b9f18bffc8de5a6"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.aarch64-apple-darwin.tar.gz"
+    sha256 = "bb355a470746cec9c5fe9fb36cf6a0383fcfafce192b0c146695dfb11729de0f"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.aarch64-apple-darwin.tar.gz"
 [[ASL2]]
 arch = "aarch64"
-git-tree-sha1 = "cc695f2fedef875929da9e9063ed491be6ca01c4"
+git-tree-sha1 = "d951382df6f001c1b156841fb9a78ff8587d1db3"
 libc = "glibc"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "c433edf020e46880367ebb402b25fab4f9134f03c0852dc34036113f753dc433"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.aarch64-linux-gnu.tar.gz"
+    sha256 = "d9173d80579e267a227e19e34cbfb2e6d7fe51297a76c4ee04a8c572ab08a40f"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.aarch64-linux-gnu.tar.gz"
 [[ASL2]]
 arch = "aarch64"
-git-tree-sha1 = "bb6121f3b972c67b145b8793bf2205835549f443"
+git-tree-sha1 = "4dfc8cd28ad7d754a65209e60364caa337505a17"
 libc = "musl"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "90a44d2458baab6172dd3aac62a2fb0c63a554bf855da32ddfcd6d4d616e34af"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.aarch64-linux-musl.tar.gz"
+    sha256 = "6a815d6c59aae28615d23f94c30b471359754c7733a0c29a062e01d84437d570"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.aarch64-linux-musl.tar.gz"
 [[ASL2]]
 arch = "aarch64"
-git-tree-sha1 = "059359bf892854001105fbde4c4a498fdeaac274"
+git-tree-sha1 = "28f9864f29ab2c63d964cca8f272436f69135b74"
 os = "freebsd"
 
     [[ASL2.download]]
-    sha256 = "dc28e95c00f2c6986ced8b02366433233d1744c4a1e74f799b895c85c1ece046"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "3f0951e1888eae1819c5e7976bf2c213ded3d11e0e773bc91c272af832c573ef"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.aarch64-unknown-freebsd.tar.gz"
 [[ASL2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "00b0ae4132fdac160797f970f77778b7da78cd73"
+git-tree-sha1 = "cd08ebffa782dd4761817705dd4d54c9b87346f5"
 libc = "glibc"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "9fb7038baa6dacc2e2b9a25f8d380aeb842d371fc30a0c776e39909218cb9766"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "dbc3ad4be22bbe61851a72596934419014660e75d0663d4ffffe6938f74ff6e8"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.armv6l-linux-gnueabihf.tar.gz"
 [[ASL2]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "5ff31be8089c0d9ee0275e79c792c7c7951b503c"
+git-tree-sha1 = "13fe4f09e9c6c78242471a8112169c028caa65c0"
 libc = "musl"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "6a94ba3375d547feab1253394b1b90890b58a1c4cb1f0ef6b75f52dc3039db14"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "6e79ceef8c9f1c3f602a95488cc8b1322e3e21c63c476bd8689713f18169dd77"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.armv6l-linux-musleabihf.tar.gz"
 [[ASL2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "bf123a746a2001c26388f9414d126058b41280ea"
+git-tree-sha1 = "7e38c60ac15b7ac5636cc7354a9d3ccb8e33b004"
 libc = "glibc"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "4d33e6730e309e21ef15ccc6e528e7dc2673dc68547410eff15544b9aaafb250"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "69d4a851370b7d21f03c8dfb051cf12d93a671eb894f9576ccad200c2632d5d1"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.armv7l-linux-gnueabihf.tar.gz"
 [[ASL2]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "f8317512f752fd2a9b53515612b4cde97d02258b"
+git-tree-sha1 = "5a5c62f75161851d5868f60a634a55b2f58b2d8f"
 libc = "musl"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "b49cc2ddb41c718528bc8651140d66b8f29e59e0ce241f6702b3e382cc677546"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "8e9bf3734aa5c51ab2967ff719030e96e2c82f375c55fa952775f7a03ba1807d"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.armv7l-linux-musleabihf.tar.gz"
 [[ASL2]]
 arch = "i686"
-git-tree-sha1 = "726b9c956afacc0843ac216383d99c54759d5faf"
+git-tree-sha1 = "50edacf6ba2c8d32d7047a4430507b46d48819b4"
 libc = "glibc"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "f842e62fe861575e5a3f2d93b5a21022de4a951f6efb3af58047144df541f995"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.i686-linux-gnu.tar.gz"
+    sha256 = "28283ef9336e074bdbf64fd7041db8e5e27757700e6ede82d95a481182d9755e"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.i686-linux-gnu.tar.gz"
 [[ASL2]]
 arch = "i686"
-git-tree-sha1 = "04bd97a4b22cfcc319a721aabdf2e9f29682d050"
+git-tree-sha1 = "88756964c483d2dd37a9bac11008306e24529944"
 libc = "musl"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "423b2f19b8938995142b1de634c22ee58679df4a5c07d6b616b7b47c5b596b37"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.i686-linux-musl.tar.gz"
+    sha256 = "ab6468c9ffa4d1973ab08dfe6a165135224cedb35bfe340a7a7255b05eee4129"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.i686-linux-musl.tar.gz"
 [[ASL2]]
 arch = "i686"
-git-tree-sha1 = "8e512591410f94ce058c813ba330516b37180431"
+git-tree-sha1 = "47a86fc1da3b05c404aa66bd924f29926ddc0630"
 os = "windows"
 
     [[ASL2.download]]
-    sha256 = "691be47020d6b63ecc2064c9cabe7a83661fa0d285b05bd24492628a07ab074f"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.i686-w64-mingw32.tar.gz"
+    sha256 = "2a7c72175c5a546816f45fd3936bbbd543b3319e331926f4799acccb1dac0835"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.i686-w64-mingw32.tar.gz"
 [[ASL2]]
 arch = "powerpc64le"
-git-tree-sha1 = "3e941a218db0ae16a02784a2b2718b9b1e7dbf5c"
+git-tree-sha1 = "df76bf64e4d8660712f3ad0be7d72479f973894f"
 libc = "glibc"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "3ce30809064a9d7f36953bdb594743592fde5cb60de8182f6f6b81b72d5ba292"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "fe4b7e44e15c234bbadd9227946001b5d21a4767601afe72b8c6e98184d91eb8"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.powerpc64le-linux-gnu.tar.gz"
 [[ASL2]]
 arch = "riscv64"
-git-tree-sha1 = "3c1269496c994b2df34327381a394b3234e43f83"
+git-tree-sha1 = "d08a78835c179adbd9045f8d60a4419f3b7cf5eb"
 libc = "glibc"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "ae66a5b55380e9a4446d487a38799f3952a0e463f3db0d741535f752bf498573"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.riscv64-linux-gnu.tar.gz"
+    sha256 = "d5b8af89e50564e795fa621a46a3d4fdb4e5881f8936c10fa7fda129931952d6"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.riscv64-linux-gnu.tar.gz"
 [[ASL2]]
 arch = "x86_64"
-git-tree-sha1 = "eaab816abbedddfd84249803f55c1a17a35da4c9"
+git-tree-sha1 = "6a129b6082e352da223782f74e0d75573d5bdb3f"
 os = "macos"
 
     [[ASL2.download]]
-    sha256 = "7f9ba97d12328ff1a6c48b62a7637147e3a4def5a8d472e4d1115c1fc6b608cb"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.x86_64-apple-darwin.tar.gz"
+    sha256 = "b72c42f9c47baa6fca2f0a26980425999952c8d988f6879b2a4f2f3fb325ad37"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.x86_64-apple-darwin.tar.gz"
 [[ASL2]]
 arch = "x86_64"
-git-tree-sha1 = "a45520203c658cb45751e9f7091bf780faeaf397"
+git-tree-sha1 = "4423fc614aba0ca102157fd318221bacb28ff81c"
 libc = "glibc"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "22054aee3bf4e40930c64a3cf63829bc3e2ced7d96fedcb07f8c82cea334af55"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.x86_64-linux-gnu.tar.gz"
+    sha256 = "5e83043af11e73ef77b9a5d49567a0adcdc24d22aa2f74ceaddb6f74680ca573"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.x86_64-linux-gnu.tar.gz"
 [[ASL2]]
 arch = "x86_64"
-git-tree-sha1 = "72a9f727e10d7049c691e1b8d3ce61af42fa3e5c"
+git-tree-sha1 = "4de451797b6d4ab6651213bdd5bd9de960443a9f"
 libc = "musl"
 os = "linux"
 
     [[ASL2.download]]
-    sha256 = "a60db463d8bcc108a19b9dca9c50a33751f3db66c651d730d86eae8f9373c4cd"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.x86_64-linux-musl.tar.gz"
+    sha256 = "eb034a16b719a1361bded8460953f9f571af078855c55b9f087eabc95145a54f"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.x86_64-linux-musl.tar.gz"
 [[ASL2]]
 arch = "x86_64"
-git-tree-sha1 = "63a8b54d050d1e0390a7e1244c0da96b837e1b31"
+git-tree-sha1 = "46240e9daf7075365a4667284dc792659183350d"
 os = "freebsd"
 
     [[ASL2.download]]
-    sha256 = "051e452dd1759c209176c79e66a7ecb34d61fe17a649cf8ccedd14a1ccd96239"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "ade39af6360082ee45532293bc78d96362800f7ddfd5c76074cf76e525166fbe"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.x86_64-unknown-freebsd.tar.gz"
 [[ASL2]]
 arch = "x86_64"
-git-tree-sha1 = "a1ed18db41c895497a58990c94667ab5c4e8202d"
+git-tree-sha1 = "fc573e9e6e735183689ca37987f3707feb8815b9"
 os = "windows"
 
     [[ASL2.download]]
-    sha256 = "11565eb7afcabff7235fd9407e7a9a4e426b254586ba4b4076039bf3106be38e"
-    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2025.11.21+0/ASL2.v2025.11.21.x86_64-w64-mingw32.tar.gz"
+    sha256 = "96358882bd3f24a26abe5d0463811bd3049de2def44ba16b5a71e3ce8d1c8bbd"
+    url = "https://github.com/JuliaBinaryWrappers/ASL2_jll.jl/releases/download/ASL2-v2026.11.11+0/ASL2.v2026.11.11.x86_64-w64-mingw32.tar.gz"
